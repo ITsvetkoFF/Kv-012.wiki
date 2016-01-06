@@ -47,4 +47,14 @@ Ability to make a custom report
 ## Team 
 
 Ability to 
-* add new user
+* see sorted by name users
+* hilight current user row
+* quick access to Trello url of user
+* simple filtering and search
+* add new user, ng form validation
+* remove user
+* edit only role of user
+* refresh page with trello
+* synchronization with trello
+* offline reading users from DB
+* panel with details, content change by click on some user
