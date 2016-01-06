@@ -43,3 +43,8 @@ Table view for Issues.
 ## Reports
 
 Ability to make a custom report
+
+## Team 
+
+Ability to 
+* add new user
