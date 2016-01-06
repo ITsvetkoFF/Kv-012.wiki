@@ -57,4 +57,6 @@ Ability to
 * refresh page with trello
 * synchronization with trello
 * offline reading users from DB
+Consists of 
+* main table
 * panel with details, content change by click on some user
